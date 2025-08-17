@@ -1,0 +1,26 @@
+# My Notes
+
+## Ideas
+- Build an AI assistant
+- Learn about MCP servers
+- Create automation scripts
+
+## Tasks for Today
+- [ ] Test file editing through Kiro
+- [ ] Create project documentation
+- [ ] Organize code files
+
+## Random Thoughts
+This file was created through Kiro's MCP interface!
+
+
+## Coding Projects
+- File System MCP Server ✅
+- Personal Task Manager
+- Code Documentation Generator
+- Automated Backup System
+
+## Learning Goals
+- Master MCP protocol
+- Build useful AI tools
+- Improve Python skills

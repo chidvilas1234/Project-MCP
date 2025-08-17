@@ -1,0 +1,11 @@
+TODO List - Edit me through Kiro!
+
+[ ] Learn MCP server integration
+[ ] Test file editing through chat
+[ ] Create more complex projects
+[ ] Explore automation possibilities
+
+Notes:
+- This file can be edited through natural language
+- Kiro can read, modify, and update this content
+- All changes are automatically backed up

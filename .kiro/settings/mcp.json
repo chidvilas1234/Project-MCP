@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "file-system-operations": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "file_system_mcp_server.main",
+        "--config",
+        "/Users/chidvilasdasaradhi/Desktop/Project-MCP/kiro-fs-config.json"
+      ],
+      "cwd": "/Users/chidvilasdasaradhi/Desktop/Project-MCP",
+      "env": {
+        "PYTHONPATH": "/Users/chidvilasdasaradhi/Desktop/Project-MCP/src"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "read_file",
+        "get_file_info",
+        "list_directory"
+      ]
+    }
+  }
+}

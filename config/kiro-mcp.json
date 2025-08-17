@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "file-system-operations": {
+      "command": "python",
+      "args": ["-m", "file_system_mcp_server.main"],
+      "cwd": ".",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "read_file",
+        "get_file_info",
+        "list_directory"
+      ]
+    }
+  }
+}
